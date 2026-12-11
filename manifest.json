@@ -1,0 +1,12 @@
+{
+  "display_name": "海盐快捷栏",
+  "loading_order": 95,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "抹茶",
+  "version": "0.1.0",
+  "homePage": "https://github.com/zhishimocha/sea-salt-shortcuts",
+  "auto_update": false
+}
