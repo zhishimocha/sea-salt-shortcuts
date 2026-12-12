@@ -56,3 +56,8 @@
 #ssc-root .ssc-btn small{display:block!important;font-size:9px!important;line-height:1.25!important;max-width:100%!important;white-space:nowrap!important;text-overflow:ellipsis;overflow:hidden}
 #ssc-root[data-labels=true] .ssc-stack .ssc-btn{min-height:43px!important}
 .ssc-empty{grid-column:1/-1;font-size:11px;opacity:.75;white-space:nowrap;padding:6px}
+
+#ssc-root[data-layout=side] .ssc-grip{touch-action:none!important;user-select:none!important;-webkit-touch-callout:none!important;min-height:32px!important}
+.ssc-pick-banner{inset:auto!important;right:auto!important;bottom:auto!important;width:max-content!important;max-width:calc(100vw - 10px)!important;gap:4px!important;flex-wrap:nowrap!important;padding:4px!important;z-index:2147483647!important}
+.ssc-pick-banner .ssc-btn{display:flex!important;align-items:center;justify-content:center;gap:5px;min-height:30px!important;padding:4px 7px!important;font-size:12px!important}
+.ssc-pick-banner .ssc-pick-grip{touch-action:none!important;cursor:grab;user-select:none;-webkit-touch-callout:none}
