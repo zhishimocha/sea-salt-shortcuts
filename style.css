@@ -61,3 +61,5 @@
 .ssc-pick-banner{inset:auto!important;right:auto!important;bottom:auto!important;width:max-content!important;max-width:calc(100vw - 10px)!important;gap:4px!important;flex-wrap:nowrap!important;padding:4px!important;z-index:2147483647!important}
 .ssc-pick-banner .ssc-btn{display:flex!important;align-items:center;justify-content:center;gap:5px;min-height:30px!important;padding:4px 7px!important;font-size:12px!important}
 .ssc-pick-banner .ssc-pick-grip{touch-action:none!important;cursor:grab;user-select:none;-webkit-touch-callout:none}
+
+.ssc-record-bar .ssc-btn[hidden]{display:none!important}.ssc-record-status{font-size:12px;white-space:nowrap;padding:0 3px}.ssc-record-bar[data-recording=true] .ssc-record-status{color:#c46b65;font-weight:600}.ssc-record-bar .ssc-btn{min-width:26px!important}.ssc-hint{font-size:12px;opacity:.85;margin:8px 0;overflow-wrap:anywhere}.ssc-add-grid .ssc-btn:last-child:nth-child(odd){grid-column:1/-1}
